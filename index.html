@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>碧（あおい）| 沖縄料理キッチンカー</title>
+  <meta name="description" content="沖縄の風と味をお届けするキッチンカー「碧」。ソーキそば、タコライス、ポークたまごおにぎりなど本格沖縄料理をイベント・フェス・企業行事へ出張いたします。">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ========== ヘッダー ========== -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="#" class="logo">
+        <span class="logo-main">碧</span>
+        <span class="logo-sub">あおい — 沖縄料理キッチンカー</span>
+      </a>
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="#concept">コンセプト</a></li>
+          <li><a href="#menu">メニュー</a></li>
+          <li><a href="#scenes">出店シーン</a></li>
+          <li><a href="#results">出店実績</a></li>
+          <li><a href="#booking">出店依頼</a></li>
+          <li><a href="#schedule">スケジュール</a></li>
+          <li><a href="#voice">お客様の声</a></li>
+          <li><a href="#contact" class="nav-cta">お問い合わせ</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== ファーストビュー ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-particles" id="heroParticles"></div>
+    <div class="hero-content fade-in">
+      <p class="hero-tag">Okinawan Kitchen Car</p>
+      <h1 class="hero-title">
+        沖縄の風と味を<br>
+        あなたの街へ届けます
+      </h1>
+      <p class="hero-desc">
+        青い空の下で生まれた、心あたたまる沖縄料理。<br>
+        キッチンカー「碧」が、どこへでも走ります。
+      </p>
+      <div class="hero-buttons">
+        <a href="#booking" class="btn btn-primary">出店依頼はこちら</a>
+        <a href="#menu" class="btn btn-secondary">メニューを見る</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="hero-scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== コンセプト ========== -->
+  <section class="section concept" id="concept">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">Concept</span>
+        <h2 class="section-title">碧が大切にしていること</h2>
+      </div>
+      <div class="concept-grid">
+        <div class="concept-image fade-in">
+          <div class="concept-img-placeholder">
+            <div class="placeholder-icon">🌺</div>
+            <span>キッチンカーの写真</span>
+          </div>
+        </div>
+        <div class="concept-text fade-in">
+          <h3>ただ食べるだけでなく、<br>沖縄の空気を感じてほしい。</h3>
+          <p>
+            私たちが届けたいのは、料理だけではありません。<br>
+            一口食べた瞬間に広がる、沖縄の潮風、太陽のあたたかさ、人の優しさ。<br>
+            そんな「空気ごと」をお届けすることが、碧のこだわりです。
+          </p>
+          <div class="concept-points">
+            <div class="concept-point">
+              <div class="concept-point-icon">🏝️</div>
+              <div>
+                <h4>素材へのこだわり</h4>
+                <p>沖縄直送の食材を中心に、本場の味を再現。かつお出汁、島豚、島とうがらしなど、現地の風味を大切にしています。</p>
+              </div>
+            </div>
+            <div class="concept-point">
+              <div class="concept-point-icon">🍜</div>
+              <div>
+                <h4>味付けへのこだわり</h4>
+                <p>家庭的でありながら、丁寧に仕上げた本格的な味わい。何度食べても飽きない、やさしく力強い味を追求しています。</p>
+              </div>
+            </div>
+            <div class="concept-point">
+              <div class="concept-point-icon">✨</div>
+              <div>
+                <h4>体験へのこだわり</h4>
+                <p>三線の音楽、沖縄の装飾、スタッフの明るい接客。キッチンカーの前に立つだけで、沖縄旅行気分を味わえます。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== メニュー ========== -->
+  <section class="section menu" id="menu">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">Menu</span>
+        <h2 class="section-title">こだわりの沖縄メニュー</h2>
+        <p class="section-desc">沖縄の家庭で愛される味を、一つひとつ丁寧に仕上げました。</p>
+      </div>
+      <div class="menu-grid">
+
+        <div class="menu-card fade-in">
+          <div class="menu-card-image">
+            <div class="placeholder-food">🍜</div>
+            <span class="menu-badge popular">一番人気</span>
+          </div>
+          <div class="menu-card-body">
+            <h3>ソーキそば</h3>
+            <p class="menu-price">¥850</p>
+            <p class="menu-desc">じっくり煮込んだ軟骨ソーキと、かつお出汁が香る透き通ったスープ。自家製麺のもちもち食感をお楽しみください。</p>
+            <span class="menu-recommend">スタッフおすすめ：紅生姜とコーレーグースで味変も◎</span>
+          </div>
+        </div>
+
+        <div class="menu-card fade-in">
+          <div class="menu-card-image">
+            <div class="placeholder-food">🌮</div>
+            <span class="menu-badge popular">大人気</span>
+          </div>
+          <div class="menu-card-body">
+            <h3>タコライス</h3>
+            <p class="menu-price">¥800</p>
+            <p class="menu-desc">スパイシーなタコミートに、新鮮な野菜とチーズをたっぷり。ピリッと辛い特製サルサソースがアクセント。</p>
+            <span class="menu-recommend">ボリューム満点で男性にも大好評！</span>
+          </div>
+        </div>
+
+        <div class="menu-card fade-in">
+          <div class="menu-card-image">
+            <div class="placeholder-food">🍜</div>
+          </div>
+          <div class="menu-card-body">
+            <h3>沖縄そば</h3>
+            <p class="menu-price">¥750</p>
+            <p class="menu-desc">あっさりとした豚骨かつお出汁に、三枚肉をのせた定番の沖縄そば。子どもからお年寄りまで愛される優しい味わいです。</p>
+            <span class="menu-recommend">お子様にも食べやすい味付け</span>
+          </div>
+        </div>
+
+        <div class="menu-card fade-in">
+          <div class="menu-card-image">
+            <div class="placeholder-food">🍙</div>
+            <span class="menu-badge new">NEW</span>
+          </div>
+          <div class="menu-card-body">
+            <h3>ポークたまごおにぎり</h3>
+            <p class="menu-price">¥450</p>
+            <p class="menu-desc">沖縄県民のソウルフード。ふんわり卵と厚切りポークを、炊きたてごはんで包んだ贅沢おにぎりです。</p>
+            <span class="menu-recommend">片手で食べられるイベントの定番！</span>
+          </div>
+        </div>
+
+        <div class="menu-card fade-in">
+          <div class="menu-card-image">
+            <div class="placeholder-food">🍩</div>
+          </div>
+          <div class="menu-card-body">
+            <h3>サーターアンダギー</h3>
+            <p class="menu-price">¥300<span class="menu-price-note">（3個入り）</span></p>
+            <p class="menu-desc">外はカリッ、中はふわっ。黒糖の素朴な甘さが口いっぱいに広がる、沖縄の伝統おやつです。</p>
+            <span class="menu-recommend">揚げたてをその場で！お土産にも◎</span>
+          </div>
+        </div>
+
+        <div class="menu-card fade-in">
+          <div class="menu-card-image">
+            <div class="placeholder-food">🍹</div>
+          </div>
+          <div class="menu-card-body">
+            <h3>トロピカルドリンク</h3>
+            <p class="menu-price">¥400〜</p>
+            <p class="menu-desc">マンゴー、シークヮーサー、パッションフルーツなど、南国フルーツを使った爽やかドリンク各種。</p>
+            <span class="menu-recommend">暑い日のイベントに大人気！</span>
+          </div>
+        </div>
+
+      </div>
+      <p class="menu-note fade-in">※ 価格はイベントにより変動する場合がございます。季節限定メニューもご用意しています。</p>
+    </div>
+  </section>
+
+  <!-- ========== 出店シーン ========== -->
+  <section class="section scenes" id="scenes">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">Scenes</span>
+        <h2 class="section-title">さまざまなシーンでご活用いただけます</h2>
+        <p class="section-desc">地域のお祭りから企業イベントまで、碧はどこへでも駆けつけます。</p>
+      </div>
+      <div class="scenes-grid">
+
+        <div class="scene-card fade-in">
+          <div class="scene-icon">🎪</div>
+          <h3>地域イベント</h3>
+          <p>町内会のお祭り、商店街イベント、地域フェスティバルなど。地元の方々に沖縄の味と雰囲気を楽しんでいただけます。</p>
+        </div>
+
+        <div class="scene-card fade-in">
+          <div class="scene-icon">🎵</div>
+          <h3>フェス・野外イベント</h3>
+          <p>音楽フェスやアウトドアイベントに。青空の下で食べる沖縄料理は格別です。大量調理にも対応いたします。</p>
+        </div>
+
+        <div class="scene-card fade-in">
+          <div class="scene-icon">🎓</div>
+          <h3>学校イベント</h3>
+          <p>学園祭、文化祭、PTAイベントに。学生さんにも手が届く価格で、会場を盛り上げます。</p>
+        </div>
+
+        <div class="scene-card fade-in">
+          <div class="scene-icon">🏢</div>
+          <h3>企業イベント</h3>
+          <p>社内懇親会、福利厚生ランチ、周年イベントに。従業員様の満足度向上に貢献します。請求書払いにも対応。</p>
+        </div>
+
+        <div class="scene-card fade-in">
+          <div class="scene-icon">🍽️</div>
+          <h3>ケータリング</h3>
+          <p>結婚式の二次会、パーティー、レセプションに。会場の雰囲気に合わせた盛り付けやメニュー構成をご提案します。</p>
+        </div>
+
+        <div class="scene-card fade-in">
+          <div class="scene-icon">☀️</div>
+          <h3>ランチ出店</h3>
+          <p>オフィス街やマンション前でのランチ営業。毎日のお昼に、ちょっとした沖縄旅行気分をお届けします。</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 出店実績 ========== -->
+  <section class="section results" id="results">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">Results</span>
+        <h2 class="section-title">出店実績</h2>
+        <p class="section-desc">おかげさまで年間100件以上のイベントに出店しています。</p>
+      </div>
+      <div class="results-grid">
+
+        <div class="result-card fade-in">
+          <div class="result-image">
+            <div class="placeholder-result">📸</div>
+          </div>
+          <div class="result-body">
+            <span class="result-date">2025.11</span>
+            <h3>横浜みなとマルシェ</h3>
+            <p>2日間で800食以上を提供。「来年もぜひ来てほしい」と主催者様からお声をいただきました。</p>
+          </div>
+        </div>
+
+        <div class="result-card fade-in">
+          <div class="result-image">
+            <div class="placeholder-result">📸</div>
+          </div>
+          <div class="result-body">
+            <span class="result-date">2025.09</span>
+            <h3>株式会社サンライズ様 社内イベント</h3>
+            <p>従業員300名様のランチイベント。「福利厚生として大好評だった」とのお言葉をいただきました。</p>
+          </div>
+        </div>
+
+        <div class="result-card fade-in">
+          <div class="result-image">
+            <div class="placeholder-result">📸</div>
+          </div>
+          <div class="result-body">
+            <span class="result-date">2025.07</span>
+            <h3>湘南ビーチフェスティバル</h3>
+            <p>3日間の大型フェスに出店。海辺で味わう沖縄そばが大人気で、連日完売となりました。</p>
+          </div>
+        </div>
+
+        <div class="result-card fade-in">
+          <div class="result-image">
+            <div class="placeholder-result">📸</div>
+          </div>
+          <div class="result-body">
+            <span class="result-date">2025.05</span>
+            <h3>○○大学 学園祭</h3>
+            <p>学生実行委員会様からのご依頼。タコライスが学園祭グルメランキング1位に選ばれました。</p>
+          </div>
+        </div>
+
+      </div>
+      <div class="results-stats fade-in">
+        <div class="stat">
+          <span class="stat-number" data-target="150">0</span><span class="stat-unit">件+</span>
+          <span class="stat-label">年間出店数</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="50000">0</span><span class="stat-unit">食+</span>
+          <span class="stat-label">年間提供数</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="98">0</span><span class="stat-unit">%</span>
+          <span class="stat-label">リピート率</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 出店依頼 ========== -->
+  <section class="section booking" id="booking">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">Booking</span>
+        <h2 class="section-title">出店依頼について</h2>
+        <p class="section-desc">お気軽にご相談ください。ご要望に合わせたプランをご提案いたします。</p>
+      </div>
+
+      <div class="booking-grid">
+        <div class="booking-info fade-in">
+          <div class="booking-card">
+            <h3>出店可能エリア</h3>
+            <p>関東全域（東京・神奈川・千葉・埼玉・茨城・栃木・群馬）<br>
+            ※ その他エリアもご相談ください。遠方出張も対応いたします。</p>
+          </div>
+
+          <div class="booking-card">
+            <h3>対応可能な内容</h3>
+            <ul class="booking-list">
+              <li>地域イベント・お祭りへの出店</li>
+              <li>企業イベント・福利厚生ランチ</li>
+              <li>学校・大学イベント</li>
+              <li>フェス・野外イベント</li>
+              <li>ケータリング・パーティー</li>
+              <li>定期ランチ出店</li>
+              <li>大人数対応（500名様まで）</li>
+            </ul>
+          </div>
+
+          <div class="booking-card">
+            <h3>料金の目安</h3>
+            <table class="booking-table">
+              <tr>
+                <td>小規模イベント（〜100名）</td>
+                <td>出店料なし〜</td>
+              </tr>
+              <tr>
+                <td>中規模イベント（100〜300名）</td>
+                <td>要相談</td>
+              </tr>
+              <tr>
+                <td>大規模イベント（300名〜）</td>
+                <td>要相談</td>
+              </tr>
+              <tr>
+                <td>企業ケータリング</td>
+                <td>¥1,000〜 / 1名様</td>
+              </tr>
+            </table>
+            <p class="booking-note">※ 売上歩合制・出店料制など、柔軟に対応いたします。</p>
+          </div>
+        </div>
+
+        <div class="booking-flow fade-in">
+          <h3>ご依頼の流れ</h3>
+          <div class="flow-steps">
+            <div class="flow-step">
+              <div class="flow-number">1</div>
+              <div>
+                <h4>お問い合わせ</h4>
+                <p>お電話・LINE・フォームからお気軽にご連絡ください。</p>
+              </div>
+            </div>
+            <div class="flow-step">
+              <div class="flow-number">2</div>
+              <div>
+                <h4>ヒアリング</h4>
+                <p>イベントの規模・日時・場所・ご要望を伺います。</p>
+              </div>
+            </div>
+            <div class="flow-step">
+              <div class="flow-number">3</div>
+              <div>
+                <h4>お見積もり</h4>
+                <p>メニュー構成と料金プランをご提案いたします。</p>
+              </div>
+            </div>
+            <div class="flow-step">
+              <div class="flow-number">4</div>
+              <div>
+                <h4>ご契約</h4>
+                <p>内容にご納得いただけましたら、正式にご契約。</p>
+              </div>
+            </div>
+            <div class="flow-step">
+              <div class="flow-number">5</div>
+              <div>
+                <h4>当日出店</h4>
+                <p>準備から撤収まで、碧チームがすべて対応いたします。</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="booking-faq">
+            <h3>よくあるご質問</h3>
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>雨天の場合はどうなりますか？</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>屋根付きのキッチンカーですので、小雨程度であれば通常通り営業いたします。荒天の場合は主催者様と協議の上、対応を決定します。</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>電源や水道は必要ですか？</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>自家発電機と給排水タンクを搭載しておりますので、電源・水道不要で営業可能です。ただし、長時間営業の場合は電源をお借りできると助かります。</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>何日前までに依頼すればいいですか？</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>2週間前までのご依頼をお願いしておりますが、空きがあれば直前のご相談にも対応いたします。お気軽にお問い合わせください。</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>アレルギー対応はしていますか？</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>主要アレルゲンの表示を行っております。個別のアレルギー対応についても、事前にご相談いただければ可能な限り対応いたします。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== スケジュール ========== -->
+  <section class="section schedule" id="schedule">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">Schedule</span>
+        <h2 class="section-title">出店スケジュール</h2>
+        <p class="section-desc">碧に会える場所とスケジュールをご案内します。</p>
+      </div>
+      <div class="schedule-grid fade-in">
+
+        <div class="schedule-card">
+          <div class="schedule-date">
+            <span class="schedule-month">4月</span>
+            <span class="schedule-day">12</span>
+            <span class="schedule-dow">土</span>
+          </div>
+          <div class="schedule-info">
+            <h3>代々木公園マルシェ</h3>
+            <p class="schedule-time">11:00 〜 17:00</p>
+            <p class="schedule-place">東京都渋谷区 代々木公園イベント広場</p>
+            <a href="#" class="schedule-map">Googleマップで見る →</a>
+          </div>
+        </div>
+
+        <div class="schedule-card">
+          <div class="schedule-date">
+            <span class="schedule-month">4月</span>
+            <span class="schedule-day">19</span>
+            <span class="schedule-dow">土</span>
+          </div>
+          <div class="schedule-info">
+            <h3>川崎フードフェスティバル</h3>
+            <p class="schedule-time">10:00 〜 18:00</p>
+            <p class="schedule-place">神奈川県川崎市 ラ チッタデッラ</p>
+            <a href="#" class="schedule-map">Googleマップで見る →</a>
+          </div>
+        </div>
+
+        <div class="schedule-card">
+          <div class="schedule-date">
+            <span class="schedule-month">4月</span>
+            <span class="schedule-day">26</span>
+            <span class="schedule-dow">土</span>
+          </div>
+          <div class="schedule-info">
+            <h3>鎌倉ビーチマーケット</h3>
+            <p class="schedule-time">10:00 〜 16:00</p>
+            <p class="schedule-place">神奈川県鎌倉市 由比ヶ浜海岸</p>
+            <a href="#" class="schedule-map">Googleマップで見る →</a>
+          </div>
+        </div>
+
+        <div class="schedule-card">
+          <div class="schedule-date">
+            <span class="schedule-month">5月</span>
+            <span class="schedule-day">3</span>
+            <span class="schedule-dow">土</span>
+          </div>
+          <div class="schedule-info">
+            <h3>さいたまクラフトビールフェス</h3>
+            <p class="schedule-time">11:00 〜 20:00</p>
+            <p class="schedule-place">埼玉県さいたま市 大宮ソニックシティ前広場</p>
+            <a href="#" class="schedule-map">Googleマップで見る →</a>
+          </div>
+        </div>
+
+      </div>
+      <p class="schedule-note fade-in">※ スケジュールは変更になる場合がございます。最新情報はInstagramでご確認ください。</p>
+    </div>
+  </section>
+
+  <!-- ========== SNS ========== -->
+  <section class="section sns" id="sns">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">SNS</span>
+        <h2 class="section-title">碧の日常をフォローする</h2>
+        <p class="section-desc">出店情報・裏側・新メニューをいち早くお届け。</p>
+      </div>
+      <div class="sns-feed fade-in">
+        <div class="sns-placeholder-grid">
+          <div class="sns-placeholder-item"><span>Instagram<br>投稿 1</span></div>
+          <div class="sns-placeholder-item"><span>Instagram<br>投稿 2</span></div>
+          <div class="sns-placeholder-item"><span>Instagram<br>投稿 3</span></div>
+          <div class="sns-placeholder-item"><span>Instagram<br>投稿 4</span></div>
+          <div class="sns-placeholder-item"><span>Instagram<br>投稿 5</span></div>
+          <div class="sns-placeholder-item"><span>Instagram<br>投稿 6</span></div>
+        </div>
+        <p class="sns-note">※ 実装時にInstagram埋め込みウィジェットに差し替えてください</p>
+      </div>
+      <div class="sns-buttons fade-in">
+        <a href="#" class="sns-btn sns-instagram">
+          <span class="sns-btn-icon">&#9679;</span> Instagramをフォロー
+        </a>
+        <a href="#" class="sns-btn sns-line">
+          <span class="sns-btn-icon">&#9679;</span> LINEで友だち追加
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== お客様の声 ========== -->
+  <section class="section voice" id="voice">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">Voice</span>
+        <h2 class="section-title">お客様の声</h2>
+      </div>
+      <div class="voice-grid">
+
+        <div class="voice-card fade-in">
+          <div class="voice-stars">★★★★★</div>
+          <p class="voice-text">「ソーキそばの出汁が本格的すぎて驚きました。沖縄出身の友人も『これは本物の味だ』と太鼓判。イベントの目玉になりました！」</p>
+          <div class="voice-author">
+            <div class="voice-avatar">M</div>
+            <div>
+              <span class="voice-name">松田様</span>
+              <span class="voice-role">地域イベント主催者</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="voice-card fade-in">
+          <div class="voice-stars">★★★★★</div>
+          <p class="voice-text">「社内イベントで碧さんをお呼びしました。従業員から『こんなに美味しいキッチンカーは初めて』と大好評。また来年もお願いします。」</p>
+          <div class="voice-author">
+            <div class="voice-avatar">K</div>
+            <div>
+              <span class="voice-name">木村様</span>
+              <span class="voice-role">企業イベント担当</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="voice-card fade-in">
+          <div class="voice-stars">★★★★★</div>
+          <p class="voice-text">「学園祭で大行列ができて、会場全体が盛り上がりました。スタッフさんの元気な接客も学生たちに大人気。ぜひまた呼びたいです！」</p>
+          <div class="voice-author">
+            <div class="voice-avatar">S</div>
+            <div>
+              <span class="voice-name">佐藤様</span>
+              <span class="voice-role">大学学園祭実行委員</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="voice-card fade-in">
+          <div class="voice-stars">★★★★★</div>
+          <p class="voice-text">「マルシェに碧さんが来ると、その日の来場者数が明らかに増えます。リピーターさんも多くて、主催者としてとても助かっています。」</p>
+          <div class="voice-author">
+            <div class="voice-avatar">T</div>
+            <div>
+              <span class="voice-name">田中様</span>
+              <span class="voice-role">マルシェ主催者</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== お問い合わせ / 会社情報 ========== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">Contact</span>
+        <h2 class="section-title">お問い合わせ・会社情報</h2>
+      </div>
+      <div class="contact-grid">
+
+        <div class="contact-form-area fade-in">
+          <h3>出店のご相談・お問い合わせ</h3>
+          <p>以下のフォームまたはお電話・LINEからお気軽にご連絡ください。</p>
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">お名前 <span class="required">*</span></label>
+              <input type="text" id="name" name="name" required placeholder="山田 太郎">
+            </div>
+            <div class="form-group">
+              <label for="org">団体名・企業名</label>
+              <input type="text" id="org" name="org" placeholder="株式会社○○ / ○○実行委員会">
+            </div>
+            <div class="form-group">
+              <label for="email">メールアドレス <span class="required">*</span></label>
+              <input type="email" id="email" name="email" required placeholder="example@email.com">
+            </div>
+            <div class="form-group">
+              <label for="phone">電話番号</label>
+              <input type="tel" id="phone" name="phone" placeholder="090-1234-5678">
+            </div>
+            <div class="form-group">
+              <label for="eventType">イベント種別</label>
+              <select id="eventType" name="eventType">
+                <option value="">選択してください</option>
+                <option value="地域イベント">地域イベント・お祭り</option>
+                <option value="企業イベント">企業イベント</option>
+                <option value="学校イベント">学校・大学イベント</option>
+                <option value="フェス">フェス・野外イベント</option>
+                <option value="ケータリング">ケータリング</option>
+                <option value="ランチ出店">ランチ出店</option>
+                <option value="その他">その他</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="date">ご希望日</label>
+              <input type="date" id="date" name="date">
+            </div>
+            <div class="form-group">
+              <label for="guests">想定人数</label>
+              <input type="text" id="guests" name="guests" placeholder="約200名">
+            </div>
+            <div class="form-group full-width">
+              <label for="message">ご相談内容 <span class="required">*</span></label>
+              <textarea id="message" name="message" rows="5" required placeholder="イベントの詳細やご要望をお聞かせください。"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">送信する</button>
+          </form>
+        </div>
+
+        <div class="contact-info-area fade-in">
+          <div class="company-info">
+            <h3>ブランド情報</h3>
+            <table class="info-table">
+              <tr>
+                <th>屋号</th>
+                <td>碧（あおい）</td>
+              </tr>
+              <tr>
+                <th>代表者</th>
+                <td>比嘉 翔太</td>
+              </tr>
+              <tr>
+                <th>対応エリア</th>
+                <td>関東全域（その他応相談）</td>
+              </tr>
+              <tr>
+                <th>電話番号</th>
+                <td><a href="tel:090-1234-5678">090-1234-5678</a></td>
+              </tr>
+              <tr>
+                <th>メール</th>
+                <td><a href="mailto:info@aoi-kitchen.com">info@aoi-kitchen.com</a></td>
+              </tr>
+              <tr>
+                <th>営業時間</th>
+                <td>10:00 〜 19:00（不定休）</td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="contact-sns">
+            <h3>SNSでもお問い合わせいただけます</h3>
+            <div class="contact-sns-buttons">
+              <a href="#" class="sns-btn sns-line"><span class="sns-btn-icon">&#9679;</span> LINEで問い合わせ</a>
+              <a href="#" class="sns-btn sns-instagram"><span class="sns-btn-icon">&#9679;</span> Instagram DM</a>
+            </div>
+          </div>
+
+          <div class="contact-quick">
+            <h3>お急ぎの方はお電話で</h3>
+            <a href="tel:090-1234-5678" class="btn btn-phone">
+              <span class="phone-icon">&#9742;</span> 090-1234-5678
+            </a>
+            <p class="contact-quick-note">受付時間：10:00 〜 19:00</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== フッター ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo">碧</span>
+          <p>沖縄の風と味を、あなたの街へ。</p>
+        </div>
+        <nav class="footer-nav">
+          <ul>
+            <li><a href="#concept">コンセプト</a></li>
+            <li><a href="#menu">メニュー</a></li>
+            <li><a href="#scenes">出店シーン</a></li>
+            <li><a href="#results">出店実績</a></li>
+            <li><a href="#booking">出店依頼</a></li>
+            <li><a href="#schedule">スケジュール</a></li>
+            <li><a href="#voice">お客様の声</a></li>
+            <li><a href="#contact">お問い合わせ</a></li>
+          </ul>
+        </nav>
+        <div class="footer-sns">
+          <a href="#" class="footer-sns-link" aria-label="Instagram">IG</a>
+          <a href="#" class="footer-sns-link" aria-label="LINE">LINE</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 碧（あおい）沖縄料理キッチンカー. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== 固定CTA ========== -->
+  <div class="fixed-cta" id="fixedCta">
+    <a href="tel:090-1234-5678" class="fixed-btn fixed-phone" aria-label="電話する">
+      <span>&#9742;</span>
+    </a>
+    <a href="#" class="fixed-btn fixed-line" aria-label="LINEで問い合わせ">
+      <span>L</span>
+    </a>
+    <a href="#" class="fixed-btn fixed-ig" aria-label="Instagram">
+      <span>IG</span>
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
